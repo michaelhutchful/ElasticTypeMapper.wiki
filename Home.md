@@ -9,4 +9,12 @@ What this library seeks to do is create field type mapping as per what the user 
  Run `docker run elastictypemapper -h` to see the available 
  
 ### **Usage with MySql**
-Elastic Type Mapper uses 
+Elastic Type Mapper formats the type mapping for MySql databases to be compatible with [go-mysql-elasticsearch](https://github.com/siddontang/go-mysql-elasticsearch.git). Before running the docker compose build, change the following parameters in appsettings.json. You can always pass them as a command line argument.
+1. sqlHost
+2. sqlPassword
+3. sqlSchema
+4. sqlUser
+5. sqlPort 
+6. elasticAddress
+7. sourceDb 0 is for MySql
+Run `docker run elastictypemapper` this would create all your indices with all numbers mapped to float. Using your MySql tables as a reference.
