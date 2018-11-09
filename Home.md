@@ -17,4 +17,5 @@ Elastic Type Mapper formats the type mapping for MySql databases to be compatibl
 5. sqlPort 
 6. elasticAddress
 7. sourceDb 0 is for MySql
+
 Run `docker run elastictypemapper` this would create all your indices with all numbers mapped to float. Using your MySql tables as a reference.
